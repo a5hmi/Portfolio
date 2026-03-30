@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ashmi Maharjan — BIT Student, Digital Marketer & Frontend Developer based in Kathmandu.">
+  <title>Ashmi Maharjan | Portfolio</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="navbar-brand">Ashmi <span>Maharjan</span></div>
+    <ul>
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="media.html">Media</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <header>
+    <div class="hero-eyebrow">Available for internships</div>
+    <h1>Ashmi<br><em>Maharjan</em></h1>
+    <p class="hero-tagline">
+      BIT Student &amp; <strong>Digital Marketer</strong> — bridging tech and creative communication.
+    </p>
+    <div class="hero-cta">
+      <a href="contact.html" class="btn btn-primary">Get in touch →</a>
+      <a href="media.html" class="btn btn-outline">View my work</a>
+    </div>
+    <div class="scroll-hint">Scroll</div>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- ABOUT -->
+    <section class="section-card reveal" id="about">
+      <div class="section-label">// 01 — About</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2>A curious mind building at the intersection of tech &amp; design.</h2>
+          <p>
+            I'm a motivated second-year Bachelor of Information Technology (BIT Hons) student at
+            <strong style="color:var(--text)">Lincoln International College</strong>, affiliated with Lincoln University College, Malaysia.
+            With a solid foundation in Python, HTML/CSS, and social media management, I aim to leverage
+            my adaptability and collaborative skills to contribute to innovative tech projects and
+            marketing strategies.
+          </p>
+        </div>
+        <div class="about-avatar">
+          <div class="avatar-ring">
+            <div class="avatar-inner">AM</div>
+          </div>
+          <div class="status-badge">
+            <span class="status-dot"></span>
+            2nd Year · BIT Hons
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section-card reveal" id="skills">
+      <div class="section-label">// 02 — Skills</div>
+      <h2>What I work with</h2>
+      <div class="skills-grid">
+        <div>
+          <div class="skills-group-title">Technical</div>
+          <ul class="skill-tags">
+            <li>HTML / CSS</li>
+            <li>Python</li>
+            <li>Data Entry</li>
+            <li>Data Management</li>
+          </ul>
+        </div>
+        <div>
+          <div class="skills-group-title">Professional</div>
+          <ul class="skill-tags">
+            <li>Digital Marketing</li>
+            <li>Canva</li>
+            <li>Team Collaboration</li>
+            <li>Management</li>
+            <li>Communication</li>
+            <li>Fast Learner</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section-card reveal" id="experience">
+      <div class="section-label">// 03 — Experience</div>
+      <h2>Where I've contributed</h2>
+
+      <div class="exp-item">
+        <div class="exp-meta">EDUCATION · TEACHING</div>
+        <h3>Co-Teacher</h3>
+        <p>
+          Assisted in the instruction and mentoring of students. Applied creativity and activity
+          planning skills by designing engaging, hands-on learning activities that made concepts
+          more accessible and enjoyable.
+        </p>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-meta">MARKETING · CONTENT</div>
+        <h3>Digital Marketing</h3>
+        <p>
+          Managed social media platforms, created content, and performed data analysis.
+          Successfully executed campaigns that increased brand awareness and audience
+          engagement through strategic storytelling and visual design.
+        </p>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section-card reveal" id="projects">
+      <div class="section-label">// 04 — Projects</div>
+      <h2>Things I've built</h2>
+
+      <div class="exp-item">
+        <div class="exp-meta">HTML · CSS · DESIGN</div>
+        <h3>Portfolio Website</h3>
+        <p>
+          A personal portfolio website built using HTML and CSS to showcase my skills,
+          education, and projects — focused on clean layout and thoughtful user experience.
+        </p>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-meta">HTML · CSS · LAYOUT</div>
+        <h3>Clothing Brand Website Design</h3>
+        <p>
+          A clothing brand website design project from my 2nd semester using HTML &amp; CSS,
+          focused on clean layout, structured page design, and brand consistency.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-name">Ashmi Maharjan</div>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/asmee0_0/" target="_blank">Instagram</a>
+        <a href="https://www.facebook.com/asmee.maharjan.2025" target="_blank">Facebook</a>
+        <a href="https://www.linkedin.com/in/ashmi-maharjan-196a963a8/" target="_blank">LinkedIn</a>
+        <a href="https://www.github.com/a5hmi" target="_blank">GitHub</a>
+      </div>
+      <div class="footer-copy">© 2026 Ashmi Maharjan · Built with HTML &amp; CSS</div>
+    </div>
+  </footer>
+
+  <script>
+    // Scroll reveal
+    const observer = new IntersectionObserver(
+      entries => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }),
+      { threshold: 0.1, rootMargin: '0px 0px -60px 0px' }
+    );
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
